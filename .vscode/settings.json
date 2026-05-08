@@ -1,0 +1,10 @@
+{
+  "C_Cpp.autoAddFileAssociations": false,
+  "C_Cpp.intelliSenseEngine": "disabled",
+  "[cpp]": {
+    "editor.defaultFormatter": null
+  },
+  "files.exclude": {
+    "**/.*": true
+  }
+}

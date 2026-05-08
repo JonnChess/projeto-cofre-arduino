@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-arduino-uno", "id": "uno1", "top": 668.6, "left": 199.6, "attrs": {} },
+    {
+      "type": "wokwi-lcd2004",
+      "id": "lcd1",
+      "top": 60,
+      "left": 157.8,
+      "attrs": { "pins": "i2c" }
+    },
+    { "type": "wokwi-buzzer", "id": "bz1", "top": 152, "left": 10, "attrs": { "volume": "0.1" } },
+    {
+      "type": "wokwi-rgb-led",
+      "id": "rgb1",
+      "top": 172.8,
+      "left": 76.5,
+      "attrs": { "common": "cathode" }
+    },
+    { "type": "wokwi-servo", "id": "servo1", "top": 157.2, "left": 565, "attrs": {} },
+    { "type": "wokwi-membrane-keypad", "id": "keypad1", "top": 272.4, "left": 196.2, "attrs": {} }
+  ],
+  "connections": [
+    [ "keypad1:R1", "uno1:7", "green", [ "v28.8", "h76.8" ] ],
+    [ "keypad1:R2", "uno1:6", "green", [ "v28.8", "h86", "v19.2" ] ],
+    [ "keypad1:R3", "uno1:5", "green", [ "v28.8", "h76.5" ] ],
+    [ "keypad1:R4", "uno1:4", "green", [ "v28.8", "h76.6" ] ],
+    [ "keypad1:C1", "uno1:3", "green", [ "v28.8", "h76.7" ] ],
+    [ "keypad1:C2", "uno1:2", "green", [ "v28.8", "h76.8" ] ],
+    [ "keypad1:C3", "uno1:A1", "red", [ "v28.8", "h124.65", "v220.8", "h-61.5" ] ],
+    [ "keypad1:C4", "uno1:A0", "red", [ "v28.8", "h114.9", "v220.8", "h-71" ] ],
+    [ "servo1:GND", "uno1:GND.1", "black", [ "h-38.4", "v441.6", "h-211.5" ] ],
+    [ "servo1:V+", "uno1:5V", "cyan", [ "h-28.8", "v422.5", "h-48", "v240", "h-128.6" ] ],
+    [ "servo1:PWM", "uno1:11", "violet", [ "h-19.2", "v413", "h-202.2" ] ],
+    [ "rgb1:COM", "uno1:GND.1", "black", [ "v28.4", "h0.1", "v393.6", "h201.3" ] ],
+    [ "uno1:10", "rgb1:R", "red", [ "v-9.6", "h-191.3" ] ],
+    [ "uno1:9", "rgb1:G", "limegreen", [ "v-9.6", "h-258.4", "v-451.2" ] ],
+    [ "uno1:8", "rgb1:B", "blue", [ "v-9.6", "h0.4" ] ],
+    [ "bz1:1", "uno1:GND.1", "black", [ "v412.8", "h278.4" ] ],
+    [ "uno1:13", "bz1:2", "red", [ "v-19.2", "h-278", "v-374.4", "v-48" ] ],
+    [ "lcd1:GND", "uno1:GND.1", "black", [ "h-38.4", "v556.8", "h191.7" ] ],
+    [ "lcd1:VCC", "uno1:5V", "red", [ "h-28.8", "v777.7", "h230.4", "v-19.1" ] ],
+    [ "lcd1:SDA", "uno1:A4", "green", [ "h-19.2", "v777.8", "h303" ] ],
+    [ "lcd1:SCL", "uno1:A5", "green", [ "h-9.6", "v662.7", "v105.6", "h302.9" ] ]
+  ],
+  "dependencies": {}
+}
